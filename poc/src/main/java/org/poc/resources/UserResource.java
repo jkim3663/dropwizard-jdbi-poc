@@ -10,7 +10,6 @@ import org.jdbi.v3.sqlobject.transaction.Transaction;
 import org.poc.core.User;
 import org.poc.db.UserDAO;
 
-import javax.print.attribute.standard.Media;
 import java.util.Optional;
 
 @Path("/user")
